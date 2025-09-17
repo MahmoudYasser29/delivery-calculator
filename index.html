@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Price Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1 id="title">Delivery Price Calculator</h1>
+        <p id="subtitle">Enter pickup and delivery locations to see the price.</p>
+        
+        <div class="language-switcher">
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('ar')">عربي</button>
+        </div>
+
+        <div class="input-group">
+            <label for="pickup" id="label-pickup">📍 Pickup From</label>
+            <input type="text" id="pickup" placeholder="Enter a pickup location">
+        </div>
+
+        <div class="input-group">
+            <label for="delivery" id="label-delivery">🏁 Deliver To</label>
+            <input type="text" id="delivery" placeholder="Enter a delivery location">
+        </div>
+
+        <div id="result">
+            <p id="result-text">Please select two locations.</p>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <a href="https://wa.me/YOUR_PHONE_NUMBER" class="whatsapp-icon" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+    
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA-zaitop77l7gL_mIjWGSGFr4JWSuDKrU&libraries=places&callback=initMap" async defer></script>
+    <script src="script.js"></script>
+</body>
+</html>
